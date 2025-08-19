@@ -12,7 +12,7 @@ type Props = NativeStackScreenProps<RootStackParamList, typeof SCREEN_NAMES.SPLA
 const SplashScreen: React.FC<Props> = ({ navigation }) => {
   useEffect(() => {
     const timer = setTimeout(() => {
-      navigation.replace(SCREEN_NAMES.LOGIN);
+      navigation.replace(SCREEN_NAMES.WELCOME);
     }, 2000);
 
     return () => clearTimeout(timer);
